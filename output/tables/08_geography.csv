@@ -1,0 +1,21 @@
+﻿country,listings,metric,region,gmv_k
+Israel,1.0,country_listings,,
+Bulgaria,1.0,country_listings,,
+Brazil,1.0,country_listings,,
+Poland,2.0,country_listings,,
+India,4.0,country_listings,,
+Taiwan,12.0,country_listings,,
+Canada,16.0,country_listings,,
+China,25.0,country_listings,,
+Hong Kong,100.0,country_listings,,
+United States,1835.0,country_listings,,
+,,us_state_gmv_k,Alabama,55.43913
+,,us_state_gmv_k,Nevada,67.3507
+,,us_state_gmv_k,Pennsylvania,75.35961999999999
+,,us_state_gmv_k,Georgia,183.49537
+,,us_state_gmv_k,California,382.12503999999996
+,,us_state_gmv_k,Florida,603.42754
+,,us_state_gmv_k,New York,671.3887900000001
+,,us_state_gmv_k,Michigan,1014.9697600000001
+,,us_state_gmv_k,Texas,13010.719539999998
+,,us_state_gmv_k,New Jersey,22805.43139

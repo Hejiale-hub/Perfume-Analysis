@@ -1,0 +1,31 @@
+﻿gender,brand_clean,listings,total_sold,gmv,avg_price
+Men,Versace,20,96519.0,3542617.83,34.8
+Men,Calvin Klein,17,97572.0,2492204.62,25.71
+Men,Azzaro,15,38305.0,1673078.61,42.8
+Men,Davidoff,7,54944.0,1570975.76,26.83
+Men,Dolce & Gabbana,42,24309.0,1033498.77,54.46
+Men,Paco Rabanne,45,21579.0,972847.28,58.56
+Men,Yves Saint Laurent,35,12438.0,934467.32,65.68
+Men,Armaf,34,24282.0,875738.65,40.01
+Men,Ralph Lauren,41,16757.0,753028.32,37.82
+Men,Kenneth Cole,7,23716.0,577829.82,22.22
+Men,Burberry,12,19286.0,574393.36,39.83
+Men,Carolina Herrera,15,10575.0,574305.21,56.27
+Men,Montblanc,8,12984.0,546805.48,40.58
+Men,Giorgio Armani,60,10395.0,536332.14,56.91
+Men,Hugo Boss,7,10429.0,503341.89,44.15
+Women,Calvin Klein,17,48100.0,1274841.86,24.02
+Women,Versace,33,31558.0,919704.45,38.16
+Women,Dolce & Gabbana,43,20623.0,848608.42,35.17
+Women,Burberry,22,19075.0,652690.69,39.58
+Women,Vera Wang,3,20308.0,511833.43,23.4
+Women,Juicy Couture,13,14258.0,441570.07,27.82
+Women,Jimmy Choo,13,12204.0,427851.2,38.62
+Women,Elizabeth Taylor,7,20649.0,383075.3,18.1
+Women,Coach,15,8886.0,334963.85,34.39
+Women,Givenchy,13,6637.0,317826.06,52.1
+Women,Marc Jacobs,14,5645.0,290617.49,46.29
+Women,Estee Lauder,13,8295.0,289818.62,32.51
+Women,Guess,3,13480.0,277563.58,21.35
+Women,Perry Ellis,3,9902.0,275271.85,28.84
+Women,Hugo Boss,3,9073.0,248663.16,28.1
